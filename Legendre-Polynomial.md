@@ -1,0 +1,3 @@
+The mathematical formula of the Legendre Polynomials is: 
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=P_n(x)&space;=&space;\frac{1}{2^n&space;n!}\frac{\partial^n&space;}{\partial&space;x^n}(x^2-1)^n" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_n(x)&space;=&space;\frac{1}{2^n&space;n!}\frac{\partial^n&space;}{\partial&space;x^n}(x^2-1)^n" title="P_n(x) = \frac{1}{2^n n!}\frac{\partial^n }{\partial x^n}(x^2-1)^n" /></a>[[1](https://en.wikipedia.org/wiki/Legendre_polynomials)]
