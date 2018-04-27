@@ -1,0 +1,24 @@
+The Legendre Polynomials can be generalized and this generalization is called Associated Legendre Polynomials. Their definition can be given as a derivative:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=P_l^m(x)&space;=&space;\frac{(-1)^m}{2^ll!}(1-x^2)^{m/2}\frac{\partial^{l&plus;m}&space;}{\partial&space;x^{l&plus;m}}(x^2-1)^l" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_l^m(x)&space;=&space;\frac{(-1)^m}{2^ll!}(1-x^2)^{m/2}\frac{\partial^{l&plus;m}&space;}{\partial&space;x^{l&plus;m}}(x^2-1)^l" title="P_l^m(x) = \frac{(-1)^m}{2^ll!}(1-x^2)^{m/2}\frac{\partial^{l+m} }{\partial x^{l+m}}(x^2-1)^l" /></a>[[2](https://en.wikipedia.org/wiki/Associated_Legendre_polynomials#Definition_for_non-negative_integer_parameters_%E2%84%93_and_m)]
+
+or as recursion:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=(l-m&plus;1)P_{l&plus;1}^m(x)&space;=&space;(2l&plus;1)xP_l^m(x)&space;-&space;(l&plus;m)P_{l-1}^m(x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?(l-m&plus;1)P_{l&plus;1}^m(x)&space;=&space;(2l&plus;1)xP_l^m(x)&space;-&space;(l&plus;m)P_{l-1}^m(x)" title="(l-m+1)P_{l+1}^m(x) = (2l+1)xP_l^m(x) - (l+m)P_{l-1}^m(x)" /></a>[[2](https://en.wikipedia.org/wiki/Associated_Legendre_polynomials#Definition_for_non-negative_integer_parameters_%E2%84%93_and_m)]
+
+However, those two formulas are not suited for numerical computation. For numerical computation, the following formula can be use (demonstrated in [[3](http://www.scielo.org.co/pdf/racefn/v37n145/v37n145a09.pdf)]):
+1. Compute <a href="https://www.codecogs.com/eqnedit.php?latex=P_l^{-l}(x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_l^{-l}(x)" title="P_l^{-l}(x)" /></a> with: 
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{(-1)^l}{2^ll!}(1-x^2)^{l/2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_l^{-l}(x)=\frac{(-1)^l}{2^ll!}(1-x^2)^{l/2}" title="\frac{(-1)^l}{2^ll!}(1-x^2)^{l/2}" /></a>
+
+2. Compute <a href="https://www.codecogs.com/eqnedit.php?latex=P_l^{1-l}(x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_l^{1-l}(x)" title="P_l^{1-l}(x)" /></a> with: 
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=P_l^{1-l}(x)&space;=&space;\frac{-2lx}{\sqrt{1-x^2}}&space;P_l^{-l}(x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_l^{1-l}(x)&space;=&space;\frac{-2lx}{\sqrt{1-x^2}}&space;P_l^{-l}(x)" title="P_l^{1-l}(x) = \frac{-2lx}{\sqrt{1-x^2}} P_l^{-l}(x)" /></a>
+
+3. Compute <a href="https://www.codecogs.com/eqnedit.php?latex=P_l^{-\left|m\right|}(x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_l^{-\left|m\right|}(x)" title="P_l^{-\left|m\right|}(x)" /></a> with the recursive formula: 
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=P_l^{m&plus;2}(x)&space;=&space;a_l^m&space;P_l^{m&plus;1}(x)&space;-b_l^m&space;P_l^{m}(x)\text{&space;where&space;}&space;\begin{cases}&space;&&space;a_l^m&space;=&space;2(m&plus;1)\frac{x}{\sqrt{1-x^2}}\\&space;&&space;b_l^m&space;=&space;(l-m)(l&plus;m&plus;1)&space;\end{cases}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_l^{m&plus;2}(x)&space;=&space;a_l^m&space;P_l^{m&plus;1}(x)&space;-b_l^m&space;P_l^{m}(x)\text{&space;where&space;}&space;\begin{cases}&space;&&space;a_l^m&space;=&space;2(m&plus;1)\frac{x}{\sqrt{1-x^2}}\\&space;&&space;b_l^m&space;=&space;(l-m)(l&plus;m&plus;1)&space;\end{cases}" title="P_l^{m+2}(x) = a_l^m P_l^{m+1}(x) -b_l^m P_l^{m}(x)\text{ where } \begin{cases} & a_l^m = 2(m+1)\frac{x}{\sqrt{1-x^2}}\\ & b_l^m = (l-m)(l+m+1) \end{cases}" /></a>
+
+4. If m is positive then obtain <a href="https://www.codecogs.com/eqnedit.php?latex=P_l^{m}(x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_l^{m}(x)" title="P_l^{m}(x)" /></a> using:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=P_l^{\left|m\right|}(x)&space;=&space;(-1)^m&space;\frac{(l&plus;\left|m\right|)!}{(l-\left|m\right|)!}P_l^{-\left|m\right|}(x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_l^{\left|m\right|}(x)&space;=&space;(-1)^m&space;\frac{(l&plus;\left|m\right|)!}{(l-\left|m\right|)!}P_l^{-\left|m\right|}(x)" title="P_l^{\left|m\right|}(x) = (-1)^m \frac{(l+\left|m\right|)!}{(l-\left|m\right|)!}P_l^{-\left|m\right|}(x)" /></a>
