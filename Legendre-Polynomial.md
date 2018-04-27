@@ -24,4 +24,13 @@ However, those two formulas are not suited for numerical computation. For numeri
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=P_l^{1-l}(x)&space;=&space;\frac{-2lx}{\sqrt{1-x^2}}&space;P_l^{-l}(x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_l^{1-l}(x)&space;=&space;\frac{-2lx}{\sqrt{1-x^2}}&space;P_l^{-l}(x)" title="P_l^{1-l}(x) = \frac{-2lx}{\sqrt{1-x^2}} P_l^{-l}(x)" /></a>
 
-3. Compute <a href="https://www.codecogs.com/eqnedit.php?latex=P_l^{-m}(x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_l^{-m}(x)" title="P_l^{-m}(x)" /></a> with: 
+3. Compute <a href="https://www.codecogs.com/eqnedit.php?latex=P_l^{-\left|m\right|}(x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_l^{-\left|m\right|}(x)" title="P_l^{-\left|m\right|}(x)" /></a> with the recursive formula: 
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=P_l^{m&plus;2}(x)&space;=&space;a_l^m&space;P_l^{m&plus;1}(x)&space;-b_l^m&space;P_l^{m}(x)\text{&space;where&space;}&space;\begin{cases}&space;&&space;a_l^m&space;=&space;2(m&plus;1)\frac{x}{\sqrt{1-x^2}}\\&space;&&space;b_l^m&space;=&space;(l-m)(l&plus;m&plus;1)&space;\end{cases}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_l^{m&plus;2}(x)&space;=&space;a_l^m&space;P_l^{m&plus;1}(x)&space;-b_l^m&space;P_l^{m}(x)\text{&space;where&space;}&space;\begin{cases}&space;&&space;a_l^m&space;=&space;2(m&plus;1)\frac{x}{\sqrt{1-x^2}}\\&space;&&space;b_l^m&space;=&space;(l-m)(l&plus;m&plus;1)&space;\end{cases}" title="P_l^{m+2}(x) = a_l^m P_l^{m+1}(x) -b_l^m P_l^{m}(x)\text{ where } \begin{cases} & a_l^m = 2(m+1)\frac{x}{\sqrt{1-x^2}}\\ & b_l^m = (l-m)(l+m+1) \end{cases}" /></a>
+
+4. If m is positive then obtain <a href="https://www.codecogs.com/eqnedit.php?latex=P_l^{m}(x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_l^{m}(x)" title="P_l^{m}(x)" /></a> using:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=P_l^{\left|m\right|}(x)&space;=&space;(-1)^m&space;\frac{(l&plus;\left|m\right|)!}{(l-\left|m\right|)!}P_l^{-\left|m\right|}(x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_l^{\left|m\right|}(x)&space;=&space;(-1)^m&space;\frac{(l&plus;\left|m\right|)!}{(l-\left|m\right|)!}P_l^{-\left|m\right|}(x)" title="P_l^{\left|m\right|}(x) = (-1)^m \frac{(l+\left|m\right|)!}{(l-\left|m\right|)!}P_l^{-\left|m\right|}(x)" /></a>
+
+### Fully Normalized Legendre Polynomial
+
