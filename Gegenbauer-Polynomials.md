@@ -1,4 +1,4 @@
-Gegenbauer Polynomials is defined by the two following initial values and the recurring formula:
+Gegenbauer Polynomials is defined by the two following initial values and the recurring formula [[1](https://en.wikipedia.org/wiki/Gegenbauer_polynomials)]:
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=C^m_{0}(x)&space;=&space;1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C^m_{0}(x)&space;=&space;1" title="C^m_{0}(x) = 1" /></a>
 
