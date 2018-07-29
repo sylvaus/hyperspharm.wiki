@@ -1,2 +1,8 @@
 Gegenbauer Polynomials is defined by the two following initial values and the recurring formula:
 
+<a href="https://www.codecogs.com/eqnedit.php?latex=C^m_{0}(x)&space;=&space;1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C^m_{0}(x)&space;=&space;1" title="C^m_{0}(x) = 1" /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=C^m_{1}(x)&space;=&space;2mx" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C^m_{1}(x)&space;=&space;2mx" title="C^m_{1}(x) = 2mx" /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=C^m_{l}(x)&space;=&space;\frac{1}{l}&space;\left[&space;2x{\left&space;(m&space;&plus;&space;l&space;-&space;1&space;\right&space;)}C^m_{l-1}(x)&space;-\left(2&space;m&space;&plus;&space;l&space;-&space;2\right)&space;C^m_{l-2}(x)&space;\right]" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C^m_{l}(x)&space;=&space;\frac{1}{l}&space;\left[&space;2x{\left&space;(m&space;&plus;&space;l&space;-&space;1&space;\right&space;)}C^m_{l-1}(x)&space;-\left(2&space;m&space;&plus;&space;l&space;-&space;2\right)&space;C^m_{l-2}(x)&space;\right]" title="C^m_{l}(x) = \frac{1}{l} \left[ 2x{\left (m + l - 1 \right )}C^m_{l-1}(x) -\left(2 m + l - 2\right) C^m_{l-2}(x) \right]" /></a>
+
