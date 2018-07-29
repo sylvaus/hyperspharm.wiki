@@ -14,4 +14,4 @@ They can be computed using the following two steps[[4](http://mitgcm.org/~mlosch
 ### Identities formulas
 <a href="https://www.codecogs.com/eqnedit.php?latex=N_l^{m}(x)&space;=&space;(-1)^mN_l^{-m}(x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?N_l^{m}(x)&space;=&space;(-1)^mN_l^{-m}(x)" title="N_l^{m}(x) = (-1)^mN_l^{-m}(x)" /></a>
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=N_{m&plus;1}^{m+1}(x)&space;=&space;x\sqrt{2l&plus;3}\;N_m^{m}(x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?N_{m&plus;1}^{m&plus;1}(x)&space;=&space;x\sqrt{2l&plus;3}\;N_m^{m}(x)" title="N_{m+1}^{m+1}(x) = x\sqrt{2l+3}\;N_m^{m}(x)" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=N_{m&plus;1}^{m&plus;1}(x)&space;=&space;\sqrt{1&space;-&space;x^2}\sqrt{\frac{2l&plus;3}{2l&plus;2}}\;N_m^{m}(x)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?N_{m&plus;1}^{m&plus;1}(x)&space;=&space;\sqrt{1&space;-&space;x^2}\sqrt{\frac{2l&plus;3}{2l&plus;2}}\;N_m^{m}(x)" title="N_{m+1}^{m+1}(x) = \sqrt{1 - x^2}\sqrt{\frac{2l+3}{2l+2}}\;N_m^{m}(x)" /></a>
